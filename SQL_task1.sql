@@ -67,75 +67,7 @@ values
 
 -------------------------------------------------------------------
 
--- 2) created Dairy products entry table
-
-create table DairyProductEntry
-(
-id serial primary key,
-first_name varchar not null,
-last_name varchar,
-gender varchar,
-Quantity int,
-Product varchar
-)
-
-select * from dairyproductentry
-
-insert into dairyproductentry(first_name, last_name, gender, quantity, product)
-values('Sudha', 'Bihari', 'Female', 1, 'Cheese'),
-('Smriti', 'Pradhan', 'Female', 3, 'Paneer'),
-('Manish', 'Dadlani', 'Male', 3, 'Milk'),
-('Sahil', 'Kulkarni', 'Male', 2, 'Butter'),
-('Shahin', 'Sheikh', 'Female', 1 , 'Milk')
-('Kunal','Kher','Male',4,'Paneer'),
-('Rohit','Kahu','Male',2,'Curd (yogurt / dahi)'),
-('Rajat','Naidu','Male',6,'Kulfi'),
-('Sahiba','Khan','Female',1,'Gulab jamun'),
-('Kunali','Jagnade','Female',4,'Sour cream'),
-('Ruhani','Shah','Female',2,'Frozen yogurt'),
-('Dev','Babu','Male',3,'Rasmalai'),
-('Baby','Jonsan','Female',4,'Rabri'),
-('John','Leo','Male',5,'Gouda'),
-('Sayali','Pate','Female',2,'Kalakand'),
-('Radhika','Janbandhu','Female',4,'Rasgulla'),
-('James','Park','Male',2,'Sour cream'),
-('Aryan','Kalambe','Male',6,'Margarine'),
-('Suhani','Rao','Female',3,'Curd (yogurt / dahi)'),
-('Radha','Shah','Female',4,'Cham cham'),
-('Lata','Kaklani','Female',5,'Peda'),
-('Avishka','Naidu','Female',2,'Kheer'),
-('Aman','Dongre','Male',3,'Rasmalai'),
-('Darshan','Bagde','Male',5,'Cheese spread'),
-('Akshay','Harde','Male',1,'Paneer'),
-('Priyanka','Nair','Female',3,'Cham cham'),
-('Vivek','Rao','Male',3,'Lassi'),
-('Monali','Mantri','Female',1,'Ricotta'),
-('Rajat','Rathi','Male',4,'Curd'),
-('Dev','Shahare','Male',2,'Butter'),
-('Rehman','Sheikh','Male',3,'Curd (yogurt / dahi)'),
-('Charlie','James','Male',2,'Milk'),
-('Bhagat','Shah','Male',4,'Gulab jamun'),
-('Tara','Rathod','Female',2,'Barfi'),
-('Rudra','Batra','Male',4,'Greek yogurt'),
-('Tejas','Kale','Male',2,'Sandesh'),
-('Omkar','Kumar','Male',3,'Paneer'),
-('Devi','Bajaj','Female',5,'Lassi'),
-('Aditya','Hajare','Male',7,'Rasmalai'),
-('Shubham','Yogi','Male',5,'Milk'),
-('Durga','Tejpal','Female',6,'Rasgulla'),
-('Shankar','Babu','Male',3,'Kulfi'),
-('Alia','Bhatt','Female',5,'Gulab jamun'),
-('Shahid','Kapoor','Male',6,'Greek yogurt'),
-('Darshan','Rawal','Male',3,'Gouda'),
-('Jayant','Naik','Male',2,'Lassi'),
-('Ashok','Reddy','Male',5,'Kalakand'),
-('Yogi','Malik','Female',3,'Barfi'),
-('Mithun','Rajput','Male',2,'Paneer'),
-('Nikhil','Bhure','Male',1,'Greek yogurt')
-
----------------------------------------------------------------------
-
--- 3) created customer retention table
+-- 2) created customer retention table
 
 create table Customer_retention(
 customer_id int,
@@ -216,6 +148,74 @@ insert into customer_retention(customer_id,customer_name,join_date,is_active,chu
 (150,'Devika Nair','2020-12-30',false,0.94,0.00)
 
 ---------------------------------------------------------------------------
+
+-- 3) created Dairy products entry table
+
+create table DairyProductEntry
+(
+id serial primary key,
+first_name varchar not null,
+last_name varchar,
+gender varchar,
+Quantity int,
+Product varchar
+)
+
+select * from dairyproductentry
+
+insert into dairyproductentry(first_name, last_name, gender, quantity, product)
+values('Sudha', 'Bihari', 'Female', 1, 'Cheese'),
+('Smriti', 'Pradhan', 'Female', 3, 'Paneer'),
+('Manish', 'Dadlani', 'Male', 3, 'Milk'),
+('Sahil', 'Kulkarni', 'Male', 2, 'Butter'),
+('Shahin', 'Sheikh', 'Female', 1 , 'Milk')
+('Kunal','Kher','Male',4,'Paneer'),
+('Rohit','Kahu','Male',2,'Curd (yogurt / dahi)'),
+('Rajat','Naidu','Male',6,'Kulfi'),
+('Sahiba','Khan','Female',1,'Gulab jamun'),
+('Kunali','Jagnade','Female',4,'Sour cream'),
+('Ruhani','Shah','Female',2,'Frozen yogurt'),
+('Dev','Babu','Male',3,'Rasmalai'),
+('Baby','Jonsan','Female',4,'Rabri'),
+('John','Leo','Male',5,'Gouda'),
+('Sayali','Pate','Female',2,'Kalakand'),
+('Radhika','Janbandhu','Female',4,'Rasgulla'),
+('James','Park','Male',2,'Sour cream'),
+('Aryan','Kalambe','Male',6,'Margarine'),
+('Suhani','Rao','Female',3,'Curd (yogurt / dahi)'),
+('Radha','Shah','Female',4,'Cham cham'),
+('Lata','Kaklani','Female',5,'Peda'),
+('Avishka','Naidu','Female',2,'Kheer'),
+('Aman','Dongre','Male',3,'Rasmalai'),
+('Darshan','Bagde','Male',5,'Cheese spread'),
+('Akshay','Harde','Male',1,'Paneer'),
+('Priyanka','Nair','Female',3,'Cham cham'),
+('Vivek','Rao','Male',3,'Lassi'),
+('Monali','Mantri','Female',1,'Ricotta'),
+('Rajat','Rathi','Male',4,'Curd'),
+('Dev','Shahare','Male',2,'Butter'),
+('Rehman','Sheikh','Male',3,'Curd (yogurt / dahi)'),
+('Charlie','James','Male',2,'Milk'),
+('Bhagat','Shah','Male',4,'Gulab jamun'),
+('Tara','Rathod','Female',2,'Barfi'),
+('Rudra','Batra','Male',4,'Greek yogurt'),
+('Tejas','Kale','Male',2,'Sandesh'),
+('Omkar','Kumar','Male',3,'Paneer'),
+('Devi','Bajaj','Female',5,'Lassi'),
+('Aditya','Hajare','Male',7,'Rasmalai'),
+('Shubham','Yogi','Male',5,'Milk'),
+('Durga','Tejpal','Female',6,'Rasgulla'),
+('Shankar','Babu','Male',3,'Kulfi'),
+('Alia','Bhatt','Female',5,'Gulab jamun'),
+('Shahid','Kapoor','Male',6,'Greek yogurt'),
+('Darshan','Rawal','Male',3,'Gouda'),
+('Jayant','Naik','Male',2,'Lassi'),
+('Ashok','Reddy','Male',5,'Kalakand'),
+('Yogi','Malik','Female',3,'Barfi'),
+('Mithun','Rajput','Male',2,'Paneer'),
+('Nikhil','Bhure','Male',1,'Greek yogurt')
+
+---------------------------------------------------------------------
 
 -- 4) created a Library Management table
 
